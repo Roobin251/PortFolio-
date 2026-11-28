@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roobin S — Java Full Stack Developer</title>
+    <meta name="description" content="S. Roobin, Java full stack developer and administrator at Primetechnology, Dharmapuri.">
+    <script>
+        document.documentElement.classList.add('js');
+        (function () { var t = 'gruvbox'; try { var s = localStorage.getItem('theme'); if (['gruvbox','tokyo','dracula','solarized'].indexOf(s) > -1) t = s; } catch (e) {} document.documentElement.dataset.theme = t; })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+    <header class="navbar">
+        <div class="wrap nav-inner">
+            <a href="index.html" class="logo" aria-label="Roobin S, home"><span class="dim">~/</span>roobin<span class="blink-us" aria-hidden="true">_</span></a>
+            <ul class="nav-links" id="nav-links"><li><a href="index.html" aria-current="page">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="experience.html">Experience</a></li><li><a href="contact.html">Contact</a></li></ul>
+            <div class="nav-actions">
+                <select id="theme-select" class="theme-select" aria-label="Color theme">
+                    <option value="gruvbox">gruvbox</option>
+                    <option value="tokyo">tokyo night</option>
+                    <option value="dracula">dracula</option>
+                    <option value="solarized">solarized</option>
+                </select>
+                <button id="palette-btn" class="icon-btn palette-btn" aria-label="Open command menu" aria-haspopup="dialog"><span aria-hidden="true">&gt;_</span><kbd aria-hidden="true">Ctrl K</kbd></button>
+                <button id="menu-toggle" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <section class="hero">
+            <canvas id="particles-canvas" aria-hidden="true"></canvas>
+            <div class="wrap hero-grid">
+                <div>
+                    <p class="now-chip"><i></i> Now working at Primetechnology, Dharmapuri</p>
+                    <h1>Roobin S<span class="blink-us" aria-hidden="true">_</span></h1>
+                    <p class="lead">I build Java web applications with Spring Boot, and I run the academic and technical side of an IT training institute.</p>
+                    <div class="window term" id="hero-term">
+                        <div class="window-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>roobin@portfolio: ~</span></div>
+                        <div class="term-body">
+                            <p class="t-line"><span class="p">$</span><span class="cmd">whoami</span></p>
+                            <p class="t-line out">java full stack developer</p>
+                            <p class="t-line"><span class="p">$</span><span class="cmd">cat now.txt</span></p>
+                            <p class="t-line out">administrator at <span class="hl">Primetechnology</span>, Dharmapuri</p>
+                            <p class="t-line"><span class="p">$</span><span class="cmd">ls stack/</span></p>
+                            <p class="t-line out">java  spring-boot  python  kotlin  sql</p>
+                            <p class="t-line idle"><span class="p">$</span><span class="caret"></span></p>
+                        </div>
+                    </div>
+                    <div class="btn-row">
+                        <a href="projects.html" class="btn btn-primary">See my projects</a>
+                        <a href="assets/Roobin_S.pdf" class="btn btn-ghost" download><i class="fas fa-download"></i> Download resume</a>
+                    </div>
+                </div>
+                <figure class="window photo-window"><figcaption class="window-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>profile.jpg</span></figcaption><img src="images/profile.jpg" alt="Portrait of Roobin S"></figure>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap stats">
+                <div class="stat reveal"><h3 data-count="14" data-suffix="+">14+</h3><p>Months of internships</p></div>
+                <div class="stat reveal"><h3 data-count="10" data-suffix="">10</h3><p>Projects built</p></div>
+                <div class="stat reveal"><h3 data-count="25" data-suffix="+">25+</h3><p>Tools and technologies</p></div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap">
+                <div class="section-head"><h2><span class="dim">//</span> Two sides of my work</h2><p>I write code, and I also run how an institute teaches code.</p></div>
+                <div class="split">
+                    <div class="panel reveal">
+                        <h3>Developer</h3>
+                        <p class="sub">Java, Spring Boot, Hibernate, MySQL</p>
+                        <ul class="ticks"><li>Authentication, order and admin modules</li><li>REST APIs and query optimisation</li><li>Front ends with JSP/Servlets and React</li></ul>
+                    </div>
+                    <div class="panel current reveal">
+                        <h3>Administrator, Primetechnology</h3>
+                        <p class="sub">Dharmapuri &middot; current role</p>
+                        <ul class="ticks"><li>Syllabus and class schedule</li><li>Website and database management</li><li>Design updates and ideas for what the institute does next</li></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap">
+                <div class="section-head"><h2><span class="dim">//</span> Featured projects</h2><p>Three of the ten things I have built. The rest are on the projects page.</p></div>
+                <div class="projects-grid">
+            <article class="project-card reveal" data-kind="Internship" data-tech="java|spring boot|hibernate|mysql|react" data-name="online food delivery system">
+                <div class="project-cover" aria-hidden="true"><span class="lang-dot" style="--lang:#b07219"></span><span>java</span><span class="path">~/projects/food-delivery</span></div>
+                <div class="project-body">
+                    <div class="project-meta"><span>Jun 2025 – Sep 2025</span><span>Internship</span></div>
+                    <h3>Online Food Delivery System</h3>
+                    <p>Full-stack app with user authentication, dynamic menus and order management. Cut API response time by about 25%.</p>
+                    <div class="chips"><a class="chip" href="projects.html?q=Java" data-tech="Java" title="See projects using Java">Java</a><a class="chip" href="projects.html?q=Spring%20Boot" data-tech="Spring Boot" title="See projects using Spring Boot">Spring Boot</a><a class="chip" href="projects.html?q=Hibernate" data-tech="Hibernate" title="See projects using Hibernate">Hibernate</a><a class="chip" href="projects.html?q=MySQL" data-tech="MySQL" title="See projects using MySQL">MySQL</a><a class="chip" href="projects.html?q=React" data-tech="React" title="See projects using React">React</a></div>
+                    <button type="button" class="btn btn-ghost btn-sm js-details">View details</button>
+                    <div class="project-more" hidden><ul class="ticks"><li>Authentication, order and admin dashboard modules built at Tap Academy.</li><li>REST APIs in Spring Boot for orders, users and admin operations.</li><li>Optimised backend logic and SQL queries for faster order processing, about 25% faster API responses.</li></ul><div class="btn-row"></div></div>
+                </div>
+            </article>
+            <article class="project-card reveal" data-kind="Project" data-tech="java|swing|sqlite|jdbc" data-name="shop billing and inventory manager">
+                <div class="project-cover" aria-hidden="true"><span class="lang-dot" style="--lang:#b07219"></span><span>java</span><span class="path">~/projects/shop-billing</span></div>
+                <div class="project-body">
+                    <div class="project-meta"><span>Project</span><span></span></div>
+                    <h3>Shop Billing and Inventory Manager</h3>
+                    <p>An offline GST billing and inventory app for small Indian shops, with PDF invoices.</p>
+                    <div class="chips"><a class="chip" href="projects.html?q=Java" data-tech="Java" title="See projects using Java">Java</a><a class="chip" href="projects.html?q=Swing" data-tech="Swing" title="See projects using Swing">Swing</a><a class="chip" href="projects.html?q=SQLite" data-tech="SQLite" title="See projects using SQLite">SQLite</a><a class="chip" href="projects.html?q=JDBC" data-tech="JDBC" title="See projects using JDBC">JDBC</a></div>
+                    <button type="button" class="btn btn-ghost btn-sm js-details">View details</button>
+                    <div class="project-more" hidden><ul class="ticks"><li>Search products, add them to a bill, and get CGST plus SGST or IGST worked out automatically, with a bill-level discount and auto invoice numbers.</li><li>Generates printable A5 GST invoices as PDF files using a small built-in PDF writer, with no PDF library.</li><li>Inventory with HSN codes, stock-in history and low-stock alerts, plus sales reports for any date range.</li><li>Runs from one jar with SQLite bundled in. All data stays in a single local file and no internet is needed.</li></ul><div class="btn-row"></div></div>
+                </div>
+            </article>
+            <article class="project-card reveal" data-kind="Project" data-tech="kotlin|android|firebase|firestore|aes-256-gcm" data-name="nova: private encrypted chat">
+                <div class="project-cover" aria-hidden="true"><span class="lang-dot" style="--lang:#A97BFF"></span><span>kotlin</span><span class="path">~/projects/nova-chat</span></div>
+                <div class="project-body">
+                    <div class="project-meta"><span>Project</span><span></span></div>
+                    <h3>Nova: Private Encrypted Chat</h3>
+                    <p>An Android chat app for two people, end-to-end encrypted and styled like an AI assistant.</p>
+                    <div class="chips"><a class="chip" href="projects.html?q=Kotlin" data-tech="Kotlin" title="See projects using Kotlin">Kotlin</a><a class="chip" href="projects.html?q=Android" data-tech="Android" title="See projects using Android">Android</a><a class="chip" href="projects.html?q=Firebase" data-tech="Firebase" title="See projects using Firebase">Firebase</a><a class="chip" href="projects.html?q=Firestore" data-tech="Firestore" title="See projects using Firestore">Firestore</a><a class="chip" href="projects.html?q=AES-256-GCM" data-tech="AES-256-GCM" title="See projects using AES-256-GCM">AES-256-GCM</a></div>
+                    <button type="button" class="btn btn-ghost btn-sm js-details">View details</button>
+                    <div class="project-more" hidden><ul class="ticks"><li>Messages are encrypted on the device with AES-256-GCM, using a key derived from a shared passphrase (PBKDF2, 100,000 iterations).</li><li>Firebase Authentication handles sign-in and Cloud Firestore stores messages. Security rules allow only two members per chat.</li><li>Photos are compressed, encrypted and stored inside Firestore, so the app stays on the free Firebase plan.</li><li>Screenshots and screen recordings are blocked inside the app.</li></ul><div class="btn-row"></div></div>
+                </div>
+            </article>
+                </div>
+                <p class="more-link"><a class="btn btn-ghost" href="projects.html">View all projects</a></p>
+            </div>
+        </section>
+
+        <section class="section cta">
+            <div class="wrap">
+                <div class="panel reveal">
+                    <div><h2>Want to work together?</h2><p class="muted">Send a message or grab my resume.</p></div>
+                    <div class="btn-row">
+                        <a href="contact.html" class="btn btn-primary">Contact me</a>
+                        <a href="assets/Roobin_S.pdf" class="btn btn-ghost" download>Resume (PDF)</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap footer-inner">
+            <p>$ echo "&copy; 2026 S. Roobin" &middot; <a href="https://github.com/Roobin251/PortFolio-" target="_blank" rel="noopener">view source</a></p>
+            <div class="socials">
+                <a class="icon-btn" href="https://github.com/Roobin251" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a class="icon-btn" href="https://www.linkedin.com/in/roobin-s-b8ba2528a" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a class="icon-btn" href="https://www.instagram.com/roobin_2k4/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a class="icon-btn" href="https://discordapp.com/users/roobinmc" target="_blank" rel="noopener" aria-label="Discord"><i class="fab fa-discord"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <button type="button" id="to-top" class="icon-btn to-top" aria-label="Back to top" hidden><i class="fas fa-arrow-up"></i></button>
+
+    <dialog id="project-modal" aria-labelledby="modal-title">
+        <div class="modal-inner">
+            <button type="button" class="icon-btn modal-close" id="modal-close" aria-label="Close details"><i class="fas fa-xmark"></i></button>
+            <p class="project-meta" id="modal-meta"></p>
+            <h2 id="modal-title"></h2>
+            <p class="muted" id="modal-desc"></p>
+            <div id="modal-more"></div>
+            <div class="chips" id="modal-tech"></div>
+        </div>
+    </dialog>
+
+    <dialog id="palette" aria-label="Command menu">
+        <input id="pal-input" class="pal-input" type="text" placeholder="Type a command or page name..." autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="pal-list" aria-label="Command menu search">
+        <ul id="pal-list" class="pal-list" role="listbox" aria-label="Commands"></ul>
+        <div class="pal-foot"><span><kbd>&uarr;</kbd> <kbd>&darr;</kbd> move</span><span><kbd>Enter</kbd> run</span><span><kbd>Esc</kbd> close</span></div>
+    </dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

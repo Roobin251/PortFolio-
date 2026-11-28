@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About — Roobin S</title>
+    <meta name="description" content="About S. Roobin: skills, education and certifications.">
+    <script>
+        document.documentElement.classList.add('js');
+        (function () { var t = 'gruvbox'; try { var s = localStorage.getItem('theme'); if (['gruvbox','tokyo','dracula','solarized'].indexOf(s) > -1) t = s; } catch (e) {} document.documentElement.dataset.theme = t; })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+    <header class="navbar">
+        <div class="wrap nav-inner">
+            <a href="index.html" class="logo" aria-label="Roobin S, home"><span class="dim">~/</span>roobin<span class="blink-us" aria-hidden="true">_</span></a>
+            <ul class="nav-links" id="nav-links"><li><a href="index.html">Home</a></li><li><a href="about.html" aria-current="page">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="experience.html">Experience</a></li><li><a href="contact.html">Contact</a></li></ul>
+            <div class="nav-actions">
+                <select id="theme-select" class="theme-select" aria-label="Color theme">
+                    <option value="gruvbox">gruvbox</option>
+                    <option value="tokyo">tokyo night</option>
+                    <option value="dracula">dracula</option>
+                    <option value="solarized">solarized</option>
+                </select>
+                <button id="palette-btn" class="icon-btn palette-btn" aria-label="Open command menu" aria-haspopup="dialog"><span aria-hidden="true">&gt;_</span><kbd aria-hidden="true">Ctrl K</kbd></button>
+                <button id="menu-toggle" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <section class="page-head"><div class="wrap"><h1><span class="dim">~/</span>about</h1><p>A Java developer from Dharmapuri, Tamil Nadu, now running an IT training institute.</p></div></section>
+
+        <section class="section">
+            <div class="wrap about-grid">
+                <div class="prose">
+                    <p>I am a Java full stack developer. I build web applications with Spring Boot, Hibernate and MySQL, and I have worked on sign-in, ordering and admin modules, REST APIs and database query tuning. I have also used React for parts of the front end.</p>
+                    <p>I am now the administrator at Primetechnology, an institute that trains people for careers in IT. I write the syllabus, plan the schedule, manage the website and database, update the design, and suggest what we should do next. Everything outside teaching is mine to run.</p>
+                    <p>Outside work I build my own tools: a GST billing app in Java, a Python task scheduler, an Android chat app and a job-search backend. I also try out AI models, like my Telegram bot and local setups with Ollama and LM Studio.</p>
+                    <div class="btn-row" style="margin-top:1.5rem">
+                        <a href="assets/Roobin_S.pdf" class="btn btn-primary" download><i class="fas fa-download"></i> Download resume</a>
+                        <a href="contact.html" class="btn btn-ghost">Get in touch</a>
+                    </div>
+                </div>
+                <figure class="window photo-window"><figcaption class="window-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>profile.jpg</span></figcaption><img src="images/profile.jpg" alt="Portrait of Roobin S"></figure>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap">
+                <div class="section-head"><h2><span class="dim">//</span> Skills</h2></div>
+                <div class="window reveal"><div class="window-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span>skills.js</span></div><div class="code" role="group" aria-label="Skills, written as a JavaScript object"><div class="ln"><span class="ln-t"><span class="tk-kw">const</span> <span class="tk-var">skills</span> <span class="tk-p">=</span> <span class="tk-p">{</span></span></div><div class="ln"><span class="ln-t ind"><span class="tk-key">languages</span><span class="tk-p">: [</span><a class="tk-str" href="projects.html?q=Java" data-tech="Java" title="See projects using Java">"Java"</a><span class="tk-p">, </span><a class="tk-str" href="projects.html?q=Python" data-tech="Python" title="See projects using Python">"Python"</a><span class="tk-p">, </span><a class="tk-str" href="projects.html?q=Kotlin" data-tech="Kotlin" title="See projects using Kotlin">"Kotlin"</a><span class="tk-p">, </span><a class="tk-str" href="projects.html?q=JavaScript" data-tech="JavaScript" title="See projects using JavaScript">"JavaScript"</a><span class="tk-p">, </span><span class="tk-str">"HTML"</span><span class="tk-p">, </span><span class="tk-str">"CSS"</span><span class="tk-p">, </span><span class="tk-str">"SQL"</span><span class="tk-p">],</span></span></div><div class="ln"><span class="ln-t ind"><span class="tk-key">frameworks</span><span class="tk-p">: [</span><a class="tk-str" href="projects.html?q=Spring%20Boot" data-tech="Spring Boot" title="See projects using Spring Boot">"Spring Boot"</a><span class="tk-p">, </span><a class="tk-str" href="projects.html?q=Hibernate" data-tech="Hibernate" title="See projects using Hibernate">"Hibernate"</a><span class="tk-p">, </span><span class="tk-str">"JSP/Servlets"</span><span class="tk-p">, </span><a class="tk-str" href="projects.html?q=FastAPI" data-tech="FastAPI" title="See projects using FastAPI">"FastAPI"</a><span class="tk-p">, </span><a class="tk-str" href="projects.html?q=Flask" data-tech="Flask" title="See projects using Flask">"Flask"</a><span class="tk-p">, </span><a class="tk-str" href="projects.html?q=Swing" data-tech="Swing" title="See projects using Swing">"Swing"</a><span class="tk-p">, </span><a class="tk-str" href="projects.html?q=React" data-tech="React" title="See projects using React">"React (basics)"</a><span class="tk-p">],</span></span></div><div class="ln"><span class="ln-t ind"><span class="tk-key">tools</span><span class="tk-p">: [</span><span class="tk-str">"Git"</span><span class="tk-p">, </span><span class="tk-str">"GitHub"</span><span class="tk-p">, </span><span class="tk-str">"VS Code"</span><span class="tk-p">, </span><span class="tk-str">"Eclipse"</span><span class="tk-p">, </span><span class="tk-str">"Postman"</span><span class="tk-p">, </span><span class="tk-str">"Figma"</span><span class="tk-p">, </span><span class="tk-str">"Adobe Photoshop"</span><span class="tk-p">],</span></span></div><div class="ln"><span class="ln-t ind"><span class="tk-key">other</span><span class="tk-p">: [</span><a class="tk-str" href="projects.html?q=Firebase" data-tech="Firebase" title="See projects using Firebase">"Firebase"</a><span class="tk-p">, </span><a class="tk-str" href="projects.html?q=Supabase" data-tech="Supabase" title="See projects using Supabase">"Supabase"</a><span class="tk-p">, </span><a class="tk-str" href="projects.html?q=SQLite" data-tech="SQLite" title="See projects using SQLite">"SQLite"</a><span class="tk-p">, </span><a class="tk-str" href="projects.html?q=Playwright" data-tech="Playwright" title="See projects using Playwright">"Playwright"</a><span class="tk-p">, </span><span class="tk-str">"n8n"</span><span class="tk-p">, </span><span class="tk-str">"Ollama"</span><span class="tk-p">, </span><span class="tk-str">"LM Studio"</span><span class="tk-p">, </span><span class="tk-str">"Hugging Face"</span><span class="tk-p">, </span><a class="tk-str" href="projects.html?q=Excel%20DB" data-tech="Excel DB" title="See projects using Excel DB">"Excel DB"</a><span class="tk-p">, </span><a class="tk-str" href="projects.html?q=PDF%20generation" data-tech="PDF generation" title="See projects using PDF generation">"PDF generation"</a><span class="tk-p">],</span></span></div><div class="ln"><span class="ln-t"><span class="tk-p">};</span></span></div><div class="ln"><span class="ln-t"><span class="tk-com">// click a string to see the projects that use it</span></span></div></div></div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap">
+                <div class="section-head"><h2><span class="dim">//</span> Education</h2></div>
+                <div class="timeline">
+                    <div class="entry reveal">
+                        <div class="entry-when"><strong>2021 – 2025</strong></div>
+                        <div><h3>Bachelor of Engineering, Computer Science and Engineering</h3><p class="org">Jayalakshmi Institute of Technology</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap">
+                <div class="section-head"><h2><span class="dim">//</span> Certifications</h2></div>
+                <div class="timeline">
+                <div class="entry compact reveal"><div class="entry-when">2024 – 2025</div><div><h3>Full Stack Development with Java</h3><p class="org">Infosys Springboard</p></div></div>
+                <div class="entry compact reveal"><div class="entry-when">2023 – 2024</div><div><h3>Cloud Services Management</h3><p class="org">Oracle</p></div></div>
+                <div class="entry compact reveal"><div class="entry-when">2023 – 2024</div><div><h3>Data Analytics with Cognos IBM SkillsBuild</h3><p class="org">Naalayathiran</p></div></div>
+                <div class="entry compact reveal"><div class="entry-when">2022 – 2023</div><div><h3>Network Essentials</h3><p class="org">CISCO</p></div></div>
+                <div class="entry compact reveal"><div class="entry-when">2022 – 2023</div><div><h3>Microsoft Office Fundamentals</h3><p class="org">Microsoft</p></div></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap footer-inner">
+            <p>$ echo "&copy; 2026 S. Roobin" &middot; <a href="https://github.com/Roobin251/PortFolio-" target="_blank" rel="noopener">view source</a></p>
+            <div class="socials">
+                <a class="icon-btn" href="https://github.com/Roobin251" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a class="icon-btn" href="https://www.linkedin.com/in/roobin-s-b8ba2528a" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a class="icon-btn" href="https://www.instagram.com/roobin_2k4/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a class="icon-btn" href="https://discordapp.com/users/roobinmc" target="_blank" rel="noopener" aria-label="Discord"><i class="fab fa-discord"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <button type="button" id="to-top" class="icon-btn to-top" aria-label="Back to top" hidden><i class="fas fa-arrow-up"></i></button>
+
+    <dialog id="project-modal" aria-labelledby="modal-title">
+        <div class="modal-inner">
+            <button type="button" class="icon-btn modal-close" id="modal-close" aria-label="Close details"><i class="fas fa-xmark"></i></button>
+            <p class="project-meta" id="modal-meta"></p>
+            <h2 id="modal-title"></h2>
+            <p class="muted" id="modal-desc"></p>
+            <div id="modal-more"></div>
+            <div class="chips" id="modal-tech"></div>
+        </div>
+    </dialog>
+
+    <dialog id="palette" aria-label="Command menu">
+        <input id="pal-input" class="pal-input" type="text" placeholder="Type a command or page name..." autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="pal-list" aria-label="Command menu search">
+        <ul id="pal-list" class="pal-list" role="listbox" aria-label="Commands"></ul>
+        <div class="pal-foot"><span><kbd>&uarr;</kbd> <kbd>&darr;</kbd> move</span><span><kbd>Enter</kbd> run</span><span><kbd>Esc</kbd> close</span></div>
+    </dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

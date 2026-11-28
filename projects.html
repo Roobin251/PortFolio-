@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects — Roobin S</title>
+    <meta name="description" content="Projects built by S. Roobin with Java, Spring Boot, React and Python.">
+    <script>
+        document.documentElement.classList.add('js');
+        (function () { var t = 'gruvbox'; try { var s = localStorage.getItem('theme'); if (['gruvbox','tokyo','dracula','solarized'].indexOf(s) > -1) t = s; } catch (e) {} document.documentElement.dataset.theme = t; })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+    <header class="navbar">
+        <div class="wrap nav-inner">
+            <a href="index.html" class="logo" aria-label="Roobin S, home"><span class="dim">~/</span>roobin<span class="blink-us" aria-hidden="true">_</span></a>
+            <ul class="nav-links" id="nav-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html" aria-current="page">Projects</a></li><li><a href="experience.html">Experience</a></li><li><a href="contact.html">Contact</a></li></ul>
+            <div class="nav-actions">
+                <select id="theme-select" class="theme-select" aria-label="Color theme">
+                    <option value="gruvbox">gruvbox</option>
+                    <option value="tokyo">tokyo night</option>
+                    <option value="dracula">dracula</option>
+                    <option value="solarized">solarized</option>
+                </select>
+                <button id="palette-btn" class="icon-btn palette-btn" aria-label="Open command menu" aria-haspopup="dialog"><span aria-hidden="true">&gt;_</span><kbd aria-hidden="true">Ctrl K</kbd></button>
+                <button id="menu-toggle" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <section class="page-head"><div class="wrap"><h1><span class="dim">~/</span>projects</h1><p>Ten projects, from internship work to Android and Python apps. Filter by type, search by name or technology, or open one for details.</p></div></section>
+        <section class="section">
+            <div class="wrap">
+                <div class="toolbar" role="search">
+                    <label class="search"><span class="sr-only">Search projects</span><i class="fas fa-magnifying-glass" aria-hidden="true"></i><input type="search" id="project-search" placeholder="Search name or technology, e.g. Spring Boot" autocomplete="off"></label>
+                    <div class="filters" role="group" aria-label="Filter by type">
+                        <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+                        <button type="button" class="filter" data-filter="Internship" aria-pressed="false">Internship</button>
+                        <button type="button" class="filter" data-filter="Project" aria-pressed="false">Project</button>
+                        <button type="button" class="filter" data-filter="Mini project" aria-pressed="false">Mini project</button>
+                    </div>
+                </div>
+                <p class="result-count muted" id="result-count" aria-live="polite"></p>
+                <div class="projects-grid" id="projects-grid">
+            <article class="project-card reveal" data-kind="Project" data-tech="kotlin|android|firebase|firestore|aes-256-gcm" data-name="nova: private encrypted chat">
+                <div class="project-cover" aria-hidden="true"><span class="lang-dot" style="--lang:#A97BFF"></span><span>kotlin</span><span class="path">~/projects/nova-chat</span></div>
+                <div class="project-body">
+                    <div class="project-meta"><span>Project</span><span></span></div>
+                    <h3>Nova: Private Encrypted Chat</h3>
+                    <p>An Android chat app for two people, end-to-end encrypted and styled like an AI assistant.</p>
+                    <div class="chips"><a class="chip" href="projects.html?q=Kotlin" data-tech="Kotlin" title="See projects using Kotlin">Kotlin</a><a class="chip" href="projects.html?q=Android" data-tech="Android" title="See projects using Android">Android</a><a class="chip" href="projects.html?q=Firebase" data-tech="Firebase" title="See projects using Firebase">Firebase</a><a class="chip" href="projects.html?q=Firestore" data-tech="Firestore" title="See projects using Firestore">Firestore</a><a class="chip" href="projects.html?q=AES-256-GCM" data-tech="AES-256-GCM" title="See projects using AES-256-GCM">AES-256-GCM</a></div>
+                    <button type="button" class="btn btn-ghost btn-sm js-details">View details</button>
+                    <div class="project-more" hidden><ul class="ticks"><li>Messages are encrypted on the device with AES-256-GCM, using a key derived from a shared passphrase (PBKDF2, 100,000 iterations).</li><li>Firebase Authentication handles sign-in and Cloud Firestore stores messages. Security rules allow only two members per chat.</li><li>Photos are compressed, encrypted and stored inside Firestore, so the app stays on the free Firebase plan.</li><li>Screenshots and screen recordings are blocked inside the app.</li></ul><div class="btn-row"></div></div>
+                </div>
+            </article>
+            <article class="project-card reveal" data-kind="Project" data-tech="python|fastapi|sqlite|gemini|playwright" data-name="resume parser and job scraper">
+                <div class="project-cover" aria-hidden="true"><span class="lang-dot" style="--lang:#3572A5"></span><span>python</span><span class="path">~/projects/job-scraper</span></div>
+                <div class="project-body">
+                    <div class="project-meta"><span>Project</span><span></span></div>
+                    <h3>Resume Parser and Job Scraper</h3>
+                    <p>A FastAPI backend that reads a resume, finds matching jobs and scores each one against your skills.</p>
+                    <div class="chips"><a class="chip" href="projects.html?q=Python" data-tech="Python" title="See projects using Python">Python</a><a class="chip" href="projects.html?q=FastAPI" data-tech="FastAPI" title="See projects using FastAPI">FastAPI</a><a class="chip" href="projects.html?q=SQLite" data-tech="SQLite" title="See projects using SQLite">SQLite</a><a class="chip" href="projects.html?q=Gemini" data-tech="Gemini" title="See projects using Gemini">Gemini</a><a class="chip" href="projects.html?q=Playwright" data-tech="Playwright" title="See projects using Playwright">Playwright</a></div>
+                    <button type="button" class="btn btn-ghost btn-sm js-details">View details</button>
+                    <div class="project-more" hidden><ul class="ticks"><li>Upload a PDF or DOCX resume and get a parsed profile as JSON, saved in SQLite.</li><li>Searches Remotive, and Adzuna when credentials are set, and scores jobs using skill synonyms, fuzzy matching and inferred seniority.</li><li>Generates cover letters with Gemini, with OpenAI as a fallback.</li><li>A Playwright dry run opens a job page and fills the form for review without submitting it.</li></ul><div class="btn-row"></div></div>
+                </div>
+            </article>
+            <article class="project-card reveal" data-kind="Project" data-tech="java|swing|sqlite|jdbc" data-name="shop billing and inventory manager">
+                <div class="project-cover" aria-hidden="true"><span class="lang-dot" style="--lang:#b07219"></span><span>java</span><span class="path">~/projects/shop-billing</span></div>
+                <div class="project-body">
+                    <div class="project-meta"><span>Project</span><span></span></div>
+                    <h3>Shop Billing and Inventory Manager</h3>
+                    <p>An offline GST billing and inventory app for small Indian shops, with PDF invoices.</p>
+                    <div class="chips"><a class="chip" href="projects.html?q=Java" data-tech="Java" title="See projects using Java">Java</a><a class="chip" href="projects.html?q=Swing" data-tech="Swing" title="See projects using Swing">Swing</a><a class="chip" href="projects.html?q=SQLite" data-tech="SQLite" title="See projects using SQLite">SQLite</a><a class="chip" href="projects.html?q=JDBC" data-tech="JDBC" title="See projects using JDBC">JDBC</a></div>
+                    <button type="button" class="btn btn-ghost btn-sm js-details">View details</button>
+                    <div class="project-more" hidden><ul class="ticks"><li>Search products, add them to a bill, and get CGST plus SGST or IGST worked out automatically, with a bill-level discount and auto invoice numbers.</li><li>Generates printable A5 GST invoices as PDF files using a small built-in PDF writer, with no PDF library.</li><li>Inventory with HSN codes, stock-in history and low-stock alerts, plus sales reports for any date range.</li><li>Runs from one jar with SQLite bundled in. All data stays in a single local file and no internet is needed.</li></ul><div class="btn-row"></div></div>
+                </div>
+            </article>
+            <article class="project-card reveal" data-kind="Project" data-tech="python|flask|sqlite|javascript" data-name="universal script runner and task scheduler">
+                <div class="project-cover" aria-hidden="true"><span class="lang-dot" style="--lang:#3572A5"></span><span>python</span><span class="path">~/projects/script-runner</span></div>
+                <div class="project-body">
+                    <div class="project-meta"><span>Project</span><span></span></div>
+                    <h3>Universal Script Runner and Task Scheduler</h3>
+                    <p>A web app that runs Python scripts on demand or on a schedule, with logs and downloadable output files.</p>
+                    <div class="chips"><a class="chip" href="projects.html?q=Python" data-tech="Python" title="See projects using Python">Python</a><a class="chip" href="projects.html?q=Flask" data-tech="Flask" title="See projects using Flask">Flask</a><a class="chip" href="projects.html?q=SQLite" data-tech="SQLite" title="See projects using SQLite">SQLite</a><a class="chip" href="projects.html?q=JavaScript" data-tech="JavaScript" title="See projects using JavaScript">JavaScript</a></div>
+                    <button type="button" class="btn btn-ghost btn-sm js-details">View details</button>
+                    <div class="project-more" hidden><ul class="ticks"><li>Schedule a task for a set time from the browser. A background thread checks every 5 seconds and runs whatever is due.</li><li>Each script runs in its own process with a unique temporary file, and output and errors are saved to SQLite.</li><li>Dark single-page interface with task status, live logs and file downloads, written in plain HTML, CSS and JavaScript.</li></ul><div class="btn-row"></div></div>
+                </div>
+            </article>
+            <article class="project-card reveal" data-kind="Project" data-tech="java|spring boot|react|mysql" data-name="care companion">
+                <div class="project-cover" aria-hidden="true"><span class="lang-dot" style="--lang:#b07219"></span><span>java</span><span class="path">~/projects/care-companion</span></div>
+                <div class="project-body">
+                    <div class="project-meta"><span>Mar 2025 – May 2025</span><span>Project</span></div>
+                    <h3>Care Companion</h3>
+                    <p>A health management app for patients with chronic disease: patient login, medication tracking and report generation.</p>
+                    <div class="chips"><a class="chip" href="projects.html?q=Java" data-tech="Java" title="See projects using Java">Java</a><a class="chip" href="projects.html?q=Spring%20Boot" data-tech="Spring Boot" title="See projects using Spring Boot">Spring Boot</a><a class="chip" href="projects.html?q=React" data-tech="React" title="See projects using React">React</a><a class="chip" href="projects.html?q=MySQL" data-tech="MySQL" title="See projects using MySQL">MySQL</a></div>
+                    <button type="button" class="btn btn-ghost btn-sm js-details">View details</button>
+                    <div class="project-more" hidden><ul class="ticks"><li>Patient login, medication tracking and report generation modules.</li><li>Backend logic that securely manages patient data and supports daily health monitoring.</li><li>Modular design so reminders and analytics can be added later.</li></ul><div class="btn-row"></div></div>
+                </div>
+            </article>
+            <article class="project-card reveal" data-kind="Internship" data-tech="java|spring boot|hibernate|mysql|react" data-name="online food delivery system">
+                <div class="project-cover" aria-hidden="true"><span class="lang-dot" style="--lang:#b07219"></span><span>java</span><span class="path">~/projects/food-delivery</span></div>
+                <div class="project-body">
+                    <div class="project-meta"><span>Jun 2025 – Sep 2025</span><span>Internship</span></div>
+                    <h3>Online Food Delivery System</h3>
+                    <p>Full-stack app with user authentication, dynamic menus and order management. Cut API response time by about 25%.</p>
+                    <div class="chips"><a class="chip" href="projects.html?q=Java" data-tech="Java" title="See projects using Java">Java</a><a class="chip" href="projects.html?q=Spring%20Boot" data-tech="Spring Boot" title="See projects using Spring Boot">Spring Boot</a><a class="chip" href="projects.html?q=Hibernate" data-tech="Hibernate" title="See projects using Hibernate">Hibernate</a><a class="chip" href="projects.html?q=MySQL" data-tech="MySQL" title="See projects using MySQL">MySQL</a><a class="chip" href="projects.html?q=React" data-tech="React" title="See projects using React">React</a></div>
+                    <button type="button" class="btn btn-ghost btn-sm js-details">View details</button>
+                    <div class="project-more" hidden><ul class="ticks"><li>Authentication, order and admin dashboard modules built at Tap Academy.</li><li>REST APIs in Spring Boot for orders, users and admin operations.</li><li>Optimised backend logic and SQL queries for faster order processing, about 25% faster API responses.</li></ul><div class="btn-row"></div></div>
+                </div>
+            </article>
+            <article class="project-card reveal" data-kind="Internship" data-tech="java|spring boot|hibernate|mysql|react" data-name="e-commerce platform">
+                <div class="project-cover" aria-hidden="true"><span class="lang-dot" style="--lang:#b07219"></span><span>java</span><span class="path">~/projects/ecommerce-platform</span></div>
+                <div class="project-body">
+                    <div class="project-meta"><span>Jul 2024 – Dec 2024</span><span>Internship</span></div>
+                    <h3>E-Commerce Platform</h3>
+                    <p>Customer sign-in, cart and order management with separate user and admin APIs. Cut request latency by about 15%.</p>
+                    <div class="chips"><a class="chip" href="projects.html?q=Java" data-tech="Java" title="See projects using Java">Java</a><a class="chip" href="projects.html?q=Spring%20Boot" data-tech="Spring Boot" title="See projects using Spring Boot">Spring Boot</a><a class="chip" href="projects.html?q=Hibernate" data-tech="Hibernate" title="See projects using Hibernate">Hibernate</a><a class="chip" href="projects.html?q=MySQL" data-tech="MySQL" title="See projects using MySQL">MySQL</a><a class="chip" href="projects.html?q=React" data-tech="React" title="See projects using React">React</a></div>
+                    <button type="button" class="btn btn-ghost btn-sm js-details">View details</button>
+                    <div class="project-more" hidden><ul class="ticks"><li>Built and deployed at Knian Pvt Ltd with secure user authentication, cart and order management.</li><li>Designed and tested REST APIs for user and admin operations, reducing request latency by about 15%.</li><li>Improved database indexing and tuned MySQL queries to cut load time.</li></ul><div class="btn-row"></div></div>
+                </div>
+            </article>
+            <article class="project-card reveal" data-kind="Project" data-tech="python|google gemini|supabase" data-name="ai telegram companion bot">
+                <div class="project-cover" aria-hidden="true"><span class="lang-dot" style="--lang:#3572A5"></span><span>python</span><span class="path">~/projects/telegram-bot</span></div>
+                <div class="project-body">
+                    <div class="project-meta"><span>Oct 2025 – Nov 2025</span><span>Project</span></div>
+                    <h3>AI Telegram Companion Bot</h3>
+                    <p>A Telegram bot that answers with Google Gemini and keeps user context and data in Supabase.</p>
+                    <div class="chips"><a class="chip" href="projects.html?q=Python" data-tech="Python" title="See projects using Python">Python</a><a class="chip" href="projects.html?q=Google%20Gemini" data-tech="Google Gemini" title="See projects using Google Gemini">Google Gemini</a><a class="chip" href="projects.html?q=Supabase" data-tech="Supabase" title="See projects using Supabase">Supabase</a></div>
+                    <button type="button" class="btn btn-ghost btn-sm js-details">View details</button>
+                    <div class="project-more" hidden><ul class="ticks"><li>Automated Telegram bot integrated with Google Gemini for AI-based assistance.</li><li>Supabase stores data and user context between messages.</li></ul><div class="btn-row"></div></div>
+                </div>
+            </article>
+            <article class="project-card reveal" data-kind="Project" data-tech="java|excel db|pdf generation" data-name="supermarket billing system">
+                <div class="project-cover" aria-hidden="true"><span class="lang-dot" style="--lang:#b07219"></span><span>java</span><span class="path">~/projects/supermarket-billing</span></div>
+                <div class="project-body">
+                    <div class="project-meta"><span>Aug 2025</span><span>Project</span></div>
+                    <h3>Supermarket Billing System</h3>
+                    <p>Billing, tax calculation and inventory tracking, with PDF invoices. Cut manual billing errors and checkout time.</p>
+                    <div class="chips"><a class="chip" href="projects.html?q=Java" data-tech="Java" title="See projects using Java">Java</a><a class="chip" href="projects.html?q=Excel%20DB" data-tech="Excel DB" title="See projects using Excel DB">Excel DB</a><a class="chip" href="projects.html?q=PDF%20generation" data-tech="PDF generation" title="See projects using PDF generation">PDF generation</a></div>
+                    <button type="button" class="btn btn-ghost btn-sm js-details">View details</button>
+                    <div class="project-more" hidden><ul class="ticks"><li>Billing, tax calculation and inventory tracking using an Excel database.</li><li>PDF invoice generation.</li><li>Reduced manual billing errors and processing time at checkout.</li></ul><div class="btn-row"></div></div>
+                </div>
+            </article>
+            <article class="project-card reveal" data-kind="Mini project" data-tech="java" data-name="file organizer">
+                <div class="project-cover" aria-hidden="true"><span class="lang-dot" style="--lang:#b07219"></span><span>java</span><span class="path">~/projects/file-organizer</span></div>
+                <div class="project-body">
+                    <div class="project-meta"><span>Mini project</span><span></span></div>
+                    <h3>File Organizer</h3>
+                    <p>A small Java automation tool that sorts files into folders by type and size.</p>
+                    <div class="chips"><a class="chip" href="projects.html?q=Java" data-tech="Java" title="See projects using Java">Java</a></div>
+                    <button type="button" class="btn btn-ghost btn-sm js-details">View details</button>
+                    <div class="project-more" hidden><ul class="ticks"><li>Sorts and categorises files by type and size.</li></ul><div class="btn-row"></div></div>
+                </div>
+            </article>
+                </div>
+                <div class="empty" id="projects-empty" hidden><p>No projects match that search.</p><button type="button" class="btn btn-ghost" id="reset-filters">Clear search and filters</button></div>
+                <p class="more-link muted">Source code lives on my GitHub.</p>
+                <p><a class="btn btn-ghost" href="https://github.com/Roobin251" target="_blank" rel="noopener"><i class="fab fa-github"></i> Open GitHub profile</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap footer-inner">
+            <p>$ echo "&copy; 2026 S. Roobin" &middot; <a href="https://github.com/Roobin251/PortFolio-" target="_blank" rel="noopener">view source</a></p>
+            <div class="socials">
+                <a class="icon-btn" href="https://github.com/Roobin251" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a class="icon-btn" href="https://www.linkedin.com/in/roobin-s-b8ba2528a" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a class="icon-btn" href="https://www.instagram.com/roobin_2k4/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a class="icon-btn" href="https://discordapp.com/users/roobinmc" target="_blank" rel="noopener" aria-label="Discord"><i class="fab fa-discord"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <button type="button" id="to-top" class="icon-btn to-top" aria-label="Back to top" hidden><i class="fas fa-arrow-up"></i></button>
+
+    <dialog id="project-modal" aria-labelledby="modal-title">
+        <div class="modal-inner">
+            <button type="button" class="icon-btn modal-close" id="modal-close" aria-label="Close details"><i class="fas fa-xmark"></i></button>
+            <p class="project-meta" id="modal-meta"></p>
+            <h2 id="modal-title"></h2>
+            <p class="muted" id="modal-desc"></p>
+            <div id="modal-more"></div>
+            <div class="chips" id="modal-tech"></div>
+        </div>
+    </dialog>
+
+    <dialog id="palette" aria-label="Command menu">
+        <input id="pal-input" class="pal-input" type="text" placeholder="Type a command or page name..." autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="pal-list" aria-label="Command menu search">
+        <ul id="pal-list" class="pal-list" role="listbox" aria-label="Commands"></ul>
+        <div class="pal-foot"><span><kbd>&uarr;</kbd> <kbd>&darr;</kbd> move</span><span><kbd>Enter</kbd> run</span><span><kbd>Esc</kbd> close</span></div>
+    </dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

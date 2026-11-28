@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience — Roobin S</title>
+    <meta name="description" content="Work experience: Primetechnology, Tap Academy and Knian Pvt Ltd.">
+    <script>
+        document.documentElement.classList.add('js');
+        (function () { var t = 'gruvbox'; try { var s = localStorage.getItem('theme'); if (['gruvbox','tokyo','dracula','solarized'].indexOf(s) > -1) t = s; } catch (e) {} document.documentElement.dataset.theme = t; })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+    <header class="navbar">
+        <div class="wrap nav-inner">
+            <a href="index.html" class="logo" aria-label="Roobin S, home"><span class="dim">~/</span>roobin<span class="blink-us" aria-hidden="true">_</span></a>
+            <ul class="nav-links" id="nav-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="experience.html" aria-current="page">Experience</a></li><li><a href="contact.html">Contact</a></li></ul>
+            <div class="nav-actions">
+                <select id="theme-select" class="theme-select" aria-label="Color theme">
+                    <option value="gruvbox">gruvbox</option>
+                    <option value="tokyo">tokyo night</option>
+                    <option value="dracula">dracula</option>
+                    <option value="solarized">solarized</option>
+                </select>
+                <button id="palette-btn" class="icon-btn palette-btn" aria-label="Open command menu" aria-haspopup="dialog"><span aria-hidden="true">&gt;_</span><kbd aria-hidden="true">Ctrl K</kbd></button>
+                <button id="menu-toggle" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <section class="page-head"><div class="wrap"><h1><span class="dim">~/</span>experience</h1><p>Two developer internships, and now a full-time role running an institute.</p></div></section>
+        <section class="section">
+            <div class="wrap">
+                <div class="timeline log">
+                <div class="entry current reveal">
+                    <div class="entry-when"><strong>Present</strong>Dharmapuri<br><span class="badge-now">HEAD &middot; current role</span></div>
+                    <div><h3>Administrator</h3><p class="org">Primetechnology, an IT training institute</p><ul class="ticks"><li>Design the syllabus for the institute's IT courses.</li><li>Plan and manage class schedules.</li><li>Manage the institute's website and database, and make design changes to the site.</li><li>Suggest ideas and next steps for the institute, and handle day-to-day operations outside teaching.</li></ul></div>
+                </div>
+                <div class="entry reveal">
+                    <div class="entry-when"><strong>Feb 2025 – Sep 2025</strong>Bangalore<br></div>
+                    <div><h3>Full Stack Web Development Intern</h3><p class="org">Tap Academy</p><ul class="ticks"><li>Built authentication, order and admin dashboard modules for an Online Food Delivery System with Java, Spring Boot, Hibernate and MySQL.</li><li>Optimised backend logic and SQL queries, improving API response time by about 25%.</li><li>Worked in a team of four using Git, Postman and Tomcat for version control and REST API testing.</li><li>Improved the JSP/Servlets UI with form validation and responsive design fixes, which reduced input errors.</li></ul></div>
+                </div>
+                <div class="entry reveal">
+                    <div class="entry-when"><strong>Jul 2024 – Dec 2024</strong>Tiruppur<br></div>
+                    <div><h3>Full Stack Web Development Intern</h3><p class="org">Knian Pvt Ltd</p><ul class="ticks"><li>Built and deployed an e-commerce platform with Java, Spring Boot, Hibernate and MySQL, with user sign-in, cart and order management.</li><li>Designed and tested REST APIs for user and admin operations, reducing request latency by about 15%.</li><li>Improved database indexing and tuned MySQL queries to cut load time.</li><li>Worked with the front-end team so backend data matched the UI components and integration issues dropped.</li></ul></div>
+                </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap footer-inner">
+            <p>$ echo "&copy; 2026 S. Roobin" &middot; <a href="https://github.com/Roobin251/PortFolio-" target="_blank" rel="noopener">view source</a></p>
+            <div class="socials">
+                <a class="icon-btn" href="https://github.com/Roobin251" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a class="icon-btn" href="https://www.linkedin.com/in/roobin-s-b8ba2528a" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a class="icon-btn" href="https://www.instagram.com/roobin_2k4/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a class="icon-btn" href="https://discordapp.com/users/roobinmc" target="_blank" rel="noopener" aria-label="Discord"><i class="fab fa-discord"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <button type="button" id="to-top" class="icon-btn to-top" aria-label="Back to top" hidden><i class="fas fa-arrow-up"></i></button>
+
+    <dialog id="project-modal" aria-labelledby="modal-title">
+        <div class="modal-inner">
+            <button type="button" class="icon-btn modal-close" id="modal-close" aria-label="Close details"><i class="fas fa-xmark"></i></button>
+            <p class="project-meta" id="modal-meta"></p>
+            <h2 id="modal-title"></h2>
+            <p class="muted" id="modal-desc"></p>
+            <div id="modal-more"></div>
+            <div class="chips" id="modal-tech"></div>
+        </div>
+    </dialog>
+
+    <dialog id="palette" aria-label="Command menu">
+        <input id="pal-input" class="pal-input" type="text" placeholder="Type a command or page name..." autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="pal-list" aria-label="Command menu search">
+        <ul id="pal-list" class="pal-list" role="listbox" aria-label="Commands"></ul>
+        <div class="pal-foot"><span><kbd>&uarr;</kbd> <kbd>&darr;</kbd> move</span><span><kbd>Enter</kbd> run</span><span><kbd>Esc</kbd> close</span></div>
+    </dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Roobin S</title>
+    <meta name="description" content="Contact S. Roobin by email or phone.">
+    <script>
+        document.documentElement.classList.add('js');
+        (function () { var t = 'gruvbox'; try { var s = localStorage.getItem('theme'); if (['gruvbox','tokyo','dracula','solarized'].indexOf(s) > -1) t = s; } catch (e) {} document.documentElement.dataset.theme = t; })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+    <header class="navbar">
+        <div class="wrap nav-inner">
+            <a href="index.html" class="logo" aria-label="Roobin S, home"><span class="dim">~/</span>roobin<span class="blink-us" aria-hidden="true">_</span></a>
+            <ul class="nav-links" id="nav-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="experience.html">Experience</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul>
+            <div class="nav-actions">
+                <select id="theme-select" class="theme-select" aria-label="Color theme">
+                    <option value="gruvbox">gruvbox</option>
+                    <option value="tokyo">tokyo night</option>
+                    <option value="dracula">dracula</option>
+                    <option value="solarized">solarized</option>
+                </select>
+                <button id="palette-btn" class="icon-btn palette-btn" aria-label="Open command menu" aria-haspopup="dialog"><span aria-hidden="true">&gt;_</span><kbd aria-hidden="true">Ctrl K</kbd></button>
+                <button id="menu-toggle" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <section class="page-head"><div class="wrap"><h1><span class="dim">~/</span>contact</h1><p>The quickest way to reach me is email or phone.</p></div></section>
+        <section class="section">
+            <div class="wrap contact-grid">
+                <div>
+                    <ul class="contact-list">
+                        <li class="row"><a href="mailto:roobinsivan120@gmail.com"><i class="fas fa-envelope"></i><span><small>Email</small>roobinsivan120@gmail.com</span></a><button type="button" class="copy-btn" data-copy="roobinsivan120@gmail.com" aria-label="Copy email address"><i class="far fa-copy"></i><span>Copy</span></button></li>
+                        <li class="row"><a href="tel:+917550338266"><i class="fas fa-phone"></i><span><small>Phone</small>+91 75503 38266</span></a><button type="button" class="copy-btn" data-copy="+91 75503 38266" aria-label="Copy phone number"><i class="far fa-copy"></i><span>Copy</span></button></li>
+                        <li><div><i class="fas fa-location-dot"></i><span><small>Location</small>Dharmapuri, Tamil Nadu, India</span></div></li>
+                        <li><a href="assets/Roobin_S.pdf" download><i class="fas fa-file-pdf"></i><span><small>Resume</small>Download PDF</span></a></li>
+                    </ul>
+                    <div class="socials">
+                        <a class="icon-btn" href="https://github.com/Roobin251" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a class="icon-btn" href="https://www.linkedin.com/in/roobin-s-b8ba2528a" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a class="icon-btn" href="https://www.instagram.com/roobin_2k4/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a class="icon-btn" href="https://discordapp.com/users/roobinmc" target="_blank" rel="noopener" aria-label="Discord"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" novalidate>
+                    <label>Name<input type="text" name="name" autocomplete="name" required minlength="2"><span class="field-error" aria-live="polite"></span></label>
+                    <label>Email<input type="email" name="email" autocomplete="email" required><span class="field-error" aria-live="polite"></span></label>
+                    <label>Message<textarea name="message" required minlength="10" maxlength="1500"></textarea><span class="field-error" aria-live="polite"></span></label>
+                    <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="sr-only" aria-hidden="true">
+                    <button type="submit" class="btn btn-primary" id="send-btn">Send message</button>
+                    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap footer-inner">
+            <p>$ echo "&copy; 2026 S. Roobin" &middot; <a href="https://github.com/Roobin251/PortFolio-" target="_blank" rel="noopener">view source</a></p>
+            <div class="socials">
+                <a class="icon-btn" href="https://github.com/Roobin251" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a class="icon-btn" href="https://www.linkedin.com/in/roobin-s-b8ba2528a" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a class="icon-btn" href="https://www.instagram.com/roobin_2k4/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a class="icon-btn" href="https://discordapp.com/users/roobinmc" target="_blank" rel="noopener" aria-label="Discord"><i class="fab fa-discord"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <button type="button" id="to-top" class="icon-btn to-top" aria-label="Back to top" hidden><i class="fas fa-arrow-up"></i></button>
+
+    <dialog id="project-modal" aria-labelledby="modal-title">
+        <div class="modal-inner">
+            <button type="button" class="icon-btn modal-close" id="modal-close" aria-label="Close details"><i class="fas fa-xmark"></i></button>
+            <p class="project-meta" id="modal-meta"></p>
+            <h2 id="modal-title"></h2>
+            <p class="muted" id="modal-desc"></p>
+            <div id="modal-more"></div>
+            <div class="chips" id="modal-tech"></div>
+        </div>
+    </dialog>
+
+    <dialog id="palette" aria-label="Command menu">
+        <input id="pal-input" class="pal-input" type="text" placeholder="Type a command or page name..." autocomplete="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="pal-list" aria-label="Command menu search">
+        <ul id="pal-list" class="pal-list" role="listbox" aria-label="Commands"></ul>
+        <div class="pal-foot"><span><kbd>&uarr;</kbd> <kbd>&darr;</kbd> move</span><span><kbd>Enter</kbd> run</span><span><kbd>Esc</kbd> close</span></div>
+    </dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
